@@ -1,0 +1,10 @@
+diff --git a/tests/lang/bug45392.phpt b/tests/lang/bug45392.phpt
+index a9bdd40af2..d72b2e2a76 100644
+--- a/tests/lang/bug45392.phpt
++++ b/tests/lang/bug45392.phpt
+@@ -20,4 +20,5 @@ ob_end_clean();
+ ?>
+ --EXPECTF--
+ 2
++
+ Fatal error: Allowed memory size of %d bytes exhausted%s
