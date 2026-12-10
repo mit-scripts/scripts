@@ -1,0 +1,415 @@
+diff --git a/ext/session/tests/rfc1867.phpt b/ext/session/tests/rfc1867.phpt
+index 6b14bcb4ef..d949c3c57d 100644
+--- a/ext/session/tests/rfc1867.phpt
++++ b/ext/session/tests/rfc1867.phpt
+@@ -81,50 +81,4 @@ array(2) {
+     int(1)
+   }
+ }
+-array(5) {
+-  [%u|b%"start_time"]=>
+-  int(%d)
+-  [%u|b%"content_length"]=>
+-  int(%d)
+-  [%u|b%"bytes_processed"]=>
+-  int(%d)
+-  [%u|b%"done"]=>
+-  bool(true)
+-  [%u|b%"files"]=>
+-  array(2) {
+-    [0]=>
+-    array(7) {
+-      [%u|b%"field_name"]=>
+-      %unicode|string%(5) "file1"
+-      [%u|b%"name"]=>
+-      %unicode|string%(9) "file1.txt"
+-      [%u|b%"tmp_name"]=>
+-      %unicode|string%(%d) "%s"
+-      [%u|b%"error"]=>
+-      int(0)
+-      [%u|b%"done"]=>
+-      bool(true)
+-      [%u|b%"start_time"]=>
+-      int(%d)
+-      [%u|b%"bytes_processed"]=>
+-      int(1)
+-    }
+-    [1]=>
+-    array(7) {
+-      [%u|b%"field_name"]=>
+-      %unicode|string%(5) "file2"
+-      [%u|b%"name"]=>
+-      %unicode|string%(9) "file2.txt"
+-      [%u|b%"tmp_name"]=>
+-      %unicode|string%(%d) "%s"
+-      [%u|b%"error"]=>
+-      int(0)
+-      [%u|b%"done"]=>
+-      bool(true)
+-      [%u|b%"start_time"]=>
+-      int(%d)
+-      [%u|b%"bytes_processed"]=>
+-      int(1)
+-    }
+-  }
+-}
++NULL
+diff --git a/ext/session/tests/rfc1867_inter.phpt b/ext/session/tests/rfc1867_inter.phpt
+index 4d9b262230..5079149ab4 100644
+--- a/ext/session/tests/rfc1867_inter.phpt
++++ b/ext/session/tests/rfc1867_inter.phpt
+@@ -84,51 +84,5 @@ array(2) {
+     int(1)
+   }
+ }
+-array(5) {
+-  [%u|b%"start_time"]=>
+-  int(%d)
+-  [%u|b%"content_length"]=>
+-  int(%d)
+-  [%u|b%"bytes_processed"]=>
+-  int(%d)
+-  [%u|b%"done"]=>
+-  bool(true)
+-  [%u|b%"files"]=>
+-  array(2) {
+-    [0]=>
+-    array(7) {
+-      [%u|b%"field_name"]=>
+-      %unicode|string%(5) "file1"
+-      [%u|b%"name"]=>
+-      %unicode|string%(9) "file1.txt"
+-      [%u|b%"tmp_name"]=>
+-      %unicode|string%(%d) "%s"
+-      [%u|b%"error"]=>
+-      int(0)
+-      [%u|b%"done"]=>
+-      bool(true)
+-      [%u|b%"start_time"]=>
+-      int(%d)
+-      [%u|b%"bytes_processed"]=>
+-      int(1)
+-    }
+-    [1]=>
+-    array(7) {
+-      [%u|b%"field_name"]=>
+-      %unicode|string%(5) "file2"
+-      [%u|b%"name"]=>
+-      %unicode|string%(9) "file2.txt"
+-      [%u|b%"tmp_name"]=>
+-      %unicode|string%(%d) "%s"
+-      [%u|b%"error"]=>
+-      int(0)
+-      [%u|b%"done"]=>
+-      bool(true)
+-      [%u|b%"start_time"]=>
+-      int(%d)
+-      [%u|b%"bytes_processed"]=>
+-      int(1)
+-    }
+-  }
+-}
++NULL
+ NULL
+diff --git a/ext/session/tests/rfc1867_sid_cookie.phpt b/ext/session/tests/rfc1867_sid_cookie.phpt
+index 2864799335..75e6e77d66 100644
+--- a/ext/session/tests/rfc1867_sid_cookie.phpt
++++ b/ext/session/tests/rfc1867_sid_cookie.phpt
+@@ -80,50 +80,4 @@ array(2) {
+     int(1)
+   }
+ }
+-array(5) {
+-  [%u|b%"start_time"]=>
+-  int(%d)
+-  [%u|b%"content_length"]=>
+-  int(%d)
+-  [%u|b%"bytes_processed"]=>
+-  int(%d)
+-  [%u|b%"done"]=>
+-  bool(true)
+-  [%u|b%"files"]=>
+-  array(2) {
+-    [0]=>
+-    array(7) {
+-      [%u|b%"field_name"]=>
+-      %unicode|string%(5) "file1"
+-      [%u|b%"name"]=>
+-      %unicode|string%(9) "file1.txt"
+-      [%u|b%"tmp_name"]=>
+-      %unicode|string%(%d) "%s"
+-      [%u|b%"error"]=>
+-      int(0)
+-      [%u|b%"done"]=>
+-      bool(true)
+-      [%u|b%"start_time"]=>
+-      int(%d)
+-      [%u|b%"bytes_processed"]=>
+-      int(1)
+-    }
+-    [1]=>
+-    array(7) {
+-      [%u|b%"field_name"]=>
+-      %unicode|string%(5) "file2"
+-      [%u|b%"name"]=>
+-      %unicode|string%(9) "file2.txt"
+-      [%u|b%"tmp_name"]=>
+-      %unicode|string%(%d) "%s"
+-      [%u|b%"error"]=>
+-      int(0)
+-      [%u|b%"done"]=>
+-      bool(true)
+-      [%u|b%"start_time"]=>
+-      int(%d)
+-      [%u|b%"bytes_processed"]=>
+-      int(1)
+-    }
+-  }
+-}
++NULL
+diff --git a/ext/session/tests/rfc1867_sid_get.phpt b/ext/session/tests/rfc1867_sid_get.phpt
+index e3a48a1c13..fb26673b9f 100644
+--- a/ext/session/tests/rfc1867_sid_get.phpt
++++ b/ext/session/tests/rfc1867_sid_get.phpt
+@@ -78,50 +78,4 @@ array(2) {
+     int(1)
+   }
+ }
+-array(5) {
+-  [%u|b%"start_time"]=>
+-  int(%d)
+-  [%u|b%"content_length"]=>
+-  int(%d)
+-  [%u|b%"bytes_processed"]=>
+-  int(%d)
+-  [%u|b%"done"]=>
+-  bool(true)
+-  [%u|b%"files"]=>
+-  array(2) {
+-    [0]=>
+-    array(7) {
+-      [%u|b%"field_name"]=>
+-      %unicode|string%(5) "file1"
+-      [%u|b%"name"]=>
+-      %unicode|string%(9) "file1.txt"
+-      [%u|b%"tmp_name"]=>
+-      %unicode|string%(%d) "%s"
+-      [%u|b%"error"]=>
+-      int(0)
+-      [%u|b%"done"]=>
+-      bool(true)
+-      [%u|b%"start_time"]=>
+-      int(%d)
+-      [%u|b%"bytes_processed"]=>
+-      int(1)
+-    }
+-    [1]=>
+-    array(7) {
+-      [%u|b%"field_name"]=>
+-      %unicode|string%(5) "file2"
+-      [%u|b%"name"]=>
+-      %unicode|string%(9) "file2.txt"
+-      [%u|b%"tmp_name"]=>
+-      %unicode|string%(%d) "%s"
+-      [%u|b%"error"]=>
+-      int(0)
+-      [%u|b%"done"]=>
+-      bool(true)
+-      [%u|b%"start_time"]=>
+-      int(%d)
+-      [%u|b%"bytes_processed"]=>
+-      int(1)
+-    }
+-  }
+-}
++NULL
+diff --git a/ext/session/tests/rfc1867_sid_get_2.phpt b/ext/session/tests/rfc1867_sid_get_2.phpt
+index e21ca4ca2b..1488566ee3 100644
+--- a/ext/session/tests/rfc1867_sid_get_2.phpt
++++ b/ext/session/tests/rfc1867_sid_get_2.phpt
+@@ -80,50 +80,4 @@ array(2) {
+     int(1)
+   }
+ }
+-array(5) {
+-  [%u|b%"start_time"]=>
+-  int(%d)
+-  [%u|b%"content_length"]=>
+-  int(%d)
+-  [%u|b%"bytes_processed"]=>
+-  int(%d)
+-  [%u|b%"done"]=>
+-  bool(true)
+-  [%u|b%"files"]=>
+-  array(2) {
+-    [0]=>
+-    array(7) {
+-      [%u|b%"field_name"]=>
+-      %unicode|string%(5) "file1"
+-      [%u|b%"name"]=>
+-      %unicode|string%(9) "file1.txt"
+-      [%u|b%"tmp_name"]=>
+-      %unicode|string%(%d) "%s"
+-      [%u|b%"error"]=>
+-      int(0)
+-      [%u|b%"done"]=>
+-      bool(true)
+-      [%u|b%"start_time"]=>
+-      int(%d)
+-      [%u|b%"bytes_processed"]=>
+-      int(1)
+-    }
+-    [1]=>
+-    array(7) {
+-      [%u|b%"field_name"]=>
+-      %unicode|string%(5) "file2"
+-      [%u|b%"name"]=>
+-      %unicode|string%(9) "file2.txt"
+-      [%u|b%"tmp_name"]=>
+-      %unicode|string%(%d) "%s"
+-      [%u|b%"error"]=>
+-      int(0)
+-      [%u|b%"done"]=>
+-      bool(true)
+-      [%u|b%"start_time"]=>
+-      int(%d)
+-      [%u|b%"bytes_processed"]=>
+-      int(1)
+-    }
+-  }
+-}
++NULL
+diff --git a/ext/session/tests/rfc1867_sid_invalid.phpt b/ext/session/tests/rfc1867_sid_invalid.phpt
+index 4dd8f1f979..461d5e59b5 100644
+--- a/ext/session/tests/rfc1867_sid_invalid.phpt
++++ b/ext/session/tests/rfc1867_sid_invalid.phpt
+@@ -45,17 +45,6 @@ session_destroy();
+ session_destroy();
+ ?>
+ --EXPECTF--
+-Warning: Unknown: The session id is too long or contains illegal characters, valid characters are a-z, A-Z, 0-9 and '-,' in Unknown on line 0
+-
+-Warning: Unknown: The session id is too long or contains illegal characters, valid characters are a-z, A-Z, 0-9 and '-,' in Unknown on line 0
+-
+-Warning: Unknown: Failed to write session data (files). Please verify that the current setting of session.save_path is correct () in Unknown on line 0
+-
+-Warning: Unknown: The session id is too long or contains illegal characters, valid characters are a-z, A-Z, 0-9 and '-,' in Unknown on line 0
+-
+-Warning: Unknown: The session id is too long or contains illegal characters, valid characters are a-z, A-Z, 0-9 and '-,' in Unknown on line 0
+-
+-Warning: Unknown: Failed to write session data (files). Please verify that the current setting of session.save_path is correct () in Unknown on line 0
+ string(%d) "%s"
+ bool(true)
+ array(2) {
+diff --git a/ext/session/tests/rfc1867_sid_only_cookie.phpt b/ext/session/tests/rfc1867_sid_only_cookie.phpt
+index 41f6761fb9..533a79afab 100644
+--- a/ext/session/tests/rfc1867_sid_only_cookie.phpt
++++ b/ext/session/tests/rfc1867_sid_only_cookie.phpt
+@@ -80,50 +80,4 @@ array(2) {
+     int(1)
+   }
+ }
+-array(5) {
+-  [%u|b%"start_time"]=>
+-  int(%d)
+-  [%u|b%"content_length"]=>
+-  int(%d)
+-  [%u|b%"bytes_processed"]=>
+-  int(%d)
+-  [%u|b%"done"]=>
+-  bool(true)
+-  [%u|b%"files"]=>
+-  array(2) {
+-    [0]=>
+-    array(7) {
+-      [%u|b%"field_name"]=>
+-      %unicode|string%(5) "file1"
+-      [%u|b%"name"]=>
+-      %unicode|string%(9) "file1.txt"
+-      [%u|b%"tmp_name"]=>
+-      %unicode|string%(%d) "%s"
+-      [%u|b%"error"]=>
+-      int(0)
+-      [%u|b%"done"]=>
+-      bool(true)
+-      [%u|b%"start_time"]=>
+-      int(%d)
+-      [%u|b%"bytes_processed"]=>
+-      int(1)
+-    }
+-    [1]=>
+-    array(7) {
+-      [%u|b%"field_name"]=>
+-      %unicode|string%(5) "file2"
+-      [%u|b%"name"]=>
+-      %unicode|string%(9) "file2.txt"
+-      [%u|b%"tmp_name"]=>
+-      %unicode|string%(%d) "%s"
+-      [%u|b%"error"]=>
+-      int(0)
+-      [%u|b%"done"]=>
+-      bool(true)
+-      [%u|b%"start_time"]=>
+-      int(%d)
+-      [%u|b%"bytes_processed"]=>
+-      int(1)
+-    }
+-  }
+-}
++NULL
+diff --git a/ext/session/tests/rfc1867_sid_post.phpt b/ext/session/tests/rfc1867_sid_post.phpt
+index 107957f8db..f1a3f96d27 100644
+--- a/ext/session/tests/rfc1867_sid_post.phpt
++++ b/ext/session/tests/rfc1867_sid_post.phpt
+@@ -76,50 +76,4 @@ array(2) {
+     int(1)
+   }
+ }
+-array(5) {
+-  [%u|b%"start_time"]=>
+-  int(%d)
+-  [%u|b%"content_length"]=>
+-  int(%d)
+-  [%u|b%"bytes_processed"]=>
+-  int(%d)
+-  [%u|b%"done"]=>
+-  bool(true)
+-  [%u|b%"files"]=>
+-  array(2) {
+-    [0]=>
+-    array(7) {
+-      [%u|b%"field_name"]=>
+-      %unicode|string%(5) "file1"
+-      [%u|b%"name"]=>
+-      %unicode|string%(9) "file1.txt"
+-      [%u|b%"tmp_name"]=>
+-      %unicode|string%(%d) "%s"
+-      [%u|b%"error"]=>
+-      int(0)
+-      [%u|b%"done"]=>
+-      bool(true)
+-      [%u|b%"start_time"]=>
+-      int(%d)
+-      [%u|b%"bytes_processed"]=>
+-      int(1)
+-    }
+-    [1]=>
+-    array(7) {
+-      [%u|b%"field_name"]=>
+-      %unicode|string%(5) "file2"
+-      [%u|b%"name"]=>
+-      %unicode|string%(9) "file2.txt"
+-      [%u|b%"tmp_name"]=>
+-      %unicode|string%(%d) "%s"
+-      [%u|b%"error"]=>
+-      int(0)
+-      [%u|b%"done"]=>
+-      bool(true)
+-      [%u|b%"start_time"]=>
+-      int(%d)
+-      [%u|b%"bytes_processed"]=>
+-      int(1)
+-    }
+-  }
+-}
++NULL
