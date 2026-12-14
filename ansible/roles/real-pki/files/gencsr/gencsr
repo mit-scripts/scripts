@@ -2,7 +2,7 @@
 
 from OpenSSL import *
 
-PRIVATE_KEY = "/etc/pki/tls/private/scripts-2048.key"
+PRIVATE_KEY = "/etc/pki/tls/private/scripts-3072.key"
 # PEM format with no passphrase
 
 SUBJECT_ATTRIBUTES = [
