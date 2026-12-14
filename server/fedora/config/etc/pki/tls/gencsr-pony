@@ -60,7 +60,7 @@ req.add_extensions([
 ])
 
 # Add the private key, and sign the CSR
-with open('/etc/pki/tls/private/scripts-2048.key') as key_file:
+with open('/etc/pki/tls/private/scripts-3072.key') as key_file:
     private_key = crypto.load_privatekey(crypto.FILETYPE_PEM, key_file.read())
 
 req.set_pubkey(private_key)
