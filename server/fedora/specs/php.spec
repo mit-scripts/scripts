@@ -61,7 +61,7 @@
 %global upver        7.3.33
 #global rcver        RC1
 
-%define gitrev       2013f21a26a5d3d3adefc2a6f903ff28ad2334e6
+%define gitrev       bf7eb9c3f8027ef781e4e67f5459bc885d735690
 
 Summary: PHP scripting language for creating dynamic web sites
 Name: php
