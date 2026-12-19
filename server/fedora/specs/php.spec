@@ -72,7 +72,7 @@
 %global db_devel  libdb-devel
 %endif
 
-%define gitrev bd0a80bf18093b3c3a774160de8f041703c50485
+%define gitrev b7e792d3a7328196ad8950084fe1e26827518b3d
 
 Summary: PHP scripting language for creating dynamic web sites
 Name: php
